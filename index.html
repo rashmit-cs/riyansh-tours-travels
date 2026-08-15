@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Riyansh Tours &amp; Travels — Explore. Discover. Experience.</title>
+<meta name="description" content="Riyansh Tours & Travels — airport transfers, outstation cabs, local sightseeing and tour packages. Call +91 77689 46143.">
+<link rel="icon" href="assets/logo-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- route spine markers, drawn once and reused as scroll progress -->
+<div class="route-spine" aria-hidden="true">
+  <svg viewBox="0 0 40 1000" preserveAspectRatio="none">
+    <path class="route-path-track" d="M20,0 C34,120 6,200 20,320 C34,440 6,520 20,640 C34,760 6,840 20,1000" />
+    <path class="route-path-fill" d="M20,0 C34,120 6,200 20,320 C34,440 6,520 20,640 C34,760 6,840 20,1000" />
+  </svg>
+</div>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <img src="assets/logo-icon.png" alt="Riyansh Tours & Travels logo" class="brand-mark">
+      <span class="brand-text">
+        <span class="brand-name">RIYANSH</span>
+        <span class="brand-sub">Tours &amp; Travels</span>
+      </span>
+    </a>
+    <nav class="site-nav" id="site-nav">
+      <a href="#services">Services</a>
+      <a href="#fleet">Fleet</a>
+      <a href="#why">Why us</a>
+      <a href="#routes">Popular routes</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-call header-call" href="tel:+917768946143">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1L6.6 10.8z" fill="currentColor"/></svg>
+      <span>77689 46143</span>
+    </a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-sky" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <p class="eyebrow"><span class="dot"></span> Now taking bookings across Goa &amp; beyond</p>
+      <h1>Every good trip<br>starts with <span class="hl">one call.</span></h1>
+      <p class="hero-lede">Airport pickups, outstation cabs, local sightseeing and full tour packages — run by Mr. Shiva, driven by people who know these roads.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="tel:+917768946143">Call 77689 46143</a>
+        <a class="btn btn-ghost" href="https://wa.me/917768946143" target="_blank" rel="noopener">Message on WhatsApp</a>
+      </div>
+      <dl class="hero-stats">
+        <div><dt>200+</dt><dd>trips this year</dd></div>
+        <div><dt>24/7</dt><dd>booking line</dd></div>
+        <div><dt>1</dt><dd>call to confirm</dd></div>
+      </dl>
+    </div>
+    <svg class="hero-road" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,220 C300,120 500,220 720,140 C940,60 1140,180 1440,90 L1440,220 L0,220 Z" fill="var(--sand)"/>
+      <path class="road-line" d="M0,205 C300,115 500,205 720,132 C940,58 1140,168 1440,85" />
+    </svg>
+  </section>
+
+  <!-- QUICK BOOK STRIP -->
+  <section class="strip">
+    <div class="wrap strip-inner">
+      <div class="strip-item"><span class="strip-label">Proprietor</span><span class="strip-value">Mr. Shiva</span></div>
+      <div class="strip-item"><span class="strip-label">Booking line</span><span class="strip-value mono">+91 77689 46143</span></div>
+      <div class="strip-item"><span class="strip-label">Service area</span><span class="strip-value">Goa &amp; outstation, India</span></div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <p class="section-tag">01 — Services</p>
+      <h2>Wherever you're headed, there's a fare for it.</h2>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M2 16.5l6.2-2.1L15 6l2 2-6 8.2 3.5 1 5-4.7 2 1-4.3 6.5-13-.5L2 16.5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Airport transfers</h3>
+          <p>On-time pickups and drops at Goa's airports, flight tracked so we're waiting, not the other way round.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 17h16M4 17a2 2 0 100 4 2 2 0 000-4zm16 0a2 2 0 100 4 2 2 0 000-4zM4 17l1-6h14l1 6M6 11l2-5h8l2 5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Outstation cabs</h3>
+          <p>Multi-city and one-way outstation trips with a fixed fare quoted upfront — no meter surprises.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-6.3-7-11a7 7 0 1114 0c0 4.7-7 11-7 11z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="1.6"/></svg>
+          </div>
+          <h3>Local sightseeing</h3>
+          <p>Half-day and full-day city &amp; beach circuits with a driver who knows which viewpoint to hit at sunset.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M3 21h18M6 21V9l6-4 6 4v12M10 21v-6h4v6" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Corporate &amp; event travel</h3>
+          <p>Scheduled staff pickups, guest transfers and event-day fleets, billed on a single monthly invoice.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 19V6a2 2 0 012-2h8l6 6v9a2 2 0 01-2 2H6a2 2 0 01-2-2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M14 4v6h6" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Custom tour packages</h3>
+          <p>Multi-day itineraries planned around what you actually want to see — we handle the driving and the route.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <h3>24/7 availability</h3>
+          <p>Early flight, late train, last-minute plan — the booking line is answered around the clock.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLEET -->
+  <section class="section section-alt" id="fleet">
+    <div class="wrap">
+      <p class="section-tag">02 — Fleet</p>
+      <h2>Pick the size that fits your trip.</h2>
+      <div class="fleet-grid">
+        <article class="fleet-card">
+          <h3>Hatchback / Sedan</h3>
+          <p class="fleet-seats">4 seats · light luggage</p>
+          <p>The everyday ride — airport runs, local errands, quick point-to-point trips around town.</p>
+        </article>
+        <article class="fleet-card fleet-card-highlight">
+          <h3>SUV</h3>
+          <p class="fleet-seats">6–7 seats · full luggage</p>
+          <p>The one most families and small groups book for outstation trips and full-day sightseeing.</p>
+        </article>
+        <article class="fleet-card">
+          <h3>Tempo Traveller</h3>
+          <p class="fleet-seats">9–14 seats · group luggage</p>
+          <p>For wedding parties, office groups and tours travelling together on one vehicle, one bill.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="section" id="why">
+    <div class="wrap why-grid">
+      <div class="why-copy">
+        <p class="section-tag">03 — Why Riyansh</p>
+        <h2>Run like a family business, because it is one.</h2>
+        <p class="why-lede">Mr. Shiva takes every booking call personally, which means fares are agreed before you get in, and if plans change, so does the plan — no call centre, no guesswork.</p>
+      </div>
+      <ul class="why-list">
+        <li><span class="why-num">01</span><div><h4>Fixed fare, told upfront</h4><p>You know the price before the trip starts, every time.</p></div></li>
+        <li><span class="why-num">02</span><div><h4>Verified drivers</h4><p>Local drivers who know the roads, shortcuts and the right pace for hill routes.</p></div></li>
+        <li><span class="why-num">03</span><div><h4>Clean, maintained cars</h4><p>Regular servicing and AC checked before every long trip.</p></div></li>
+        <li><span class="why-num">04</span><div><h4>Direct line to the owner</h4><p>Speak to Mr. Shiva directly — not a call queue.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ROUTES -->
+  <section class="section section-alt" id="routes">
+    <div class="wrap">
+      <p class="section-tag">04 — Popular routes</p>
+      <h2>Booked most often.</h2>
+      <div class="route-grid">
+        <div class="route-row"><span>Goa Airport → Panaji / Calangute / Baga</span><span class="route-tag">Airport transfer</span></div>
+        <div class="route-row"><span>Goa → Mumbai (one-way outstation)</span><span class="route-tag">Outstation</span></div>
+        <div class="route-row"><span>Goa → Pune (round trip)</span><span class="route-tag">Outstation</span></div>
+        <div class="route-row"><span>North Goa full-day sightseeing circuit</span><span class="route-tag">Local</span></div>
+        <div class="route-row"><span>South Goa beaches &amp; spice plantation tour</span><span class="route-tag">Local</span></div>
+        <div class="route-row"><span>Goa → Gokarna / Hampi</span><span class="route-tag">Outstation</span></div>
+      </div>
+      <p class="route-note">Don't see your route? Call and we'll quote it on the spot.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="wrap contact-inner">
+      <div class="contact-copy">
+        <p class="section-tag">05 — Book now</p>
+        <h2>Tell us the route.<br>We'll handle the rest.</h2>
+        <div class="contact-block">
+          <span class="contact-label">Call or WhatsApp</span>
+          <a class="contact-number" href="tel:+917768946143">+91 77689 46143</a>
+        </div>
+        <div class="contact-block">
+          <span class="contact-label">Proprietor</span>
+          <span class="contact-value">Mr. Shiva</span>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="tel:+917768946143">Call now</a>
+          <a class="btn btn-ghost" href="https://wa.me/917768946143" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+
+      <form class="booking-form" id="booking-form" novalidate>
+        <h3>Or request a callback</h3>
+        <div class="field">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" placeholder="Full name" required>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" required>
+          </div>
+          <div class="field">
+            <label for="date">Travel date</label>
+            <input type="date" id="date" name="date">
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="pickup">Pickup location</label>
+            <input type="text" id="pickup" name="pickup" placeholder="e.g. Dabolim Airport">
+          </div>
+          <div class="field">
+            <label for="drop">Drop location</label>
+            <input type="text" id="drop" name="drop" placeholder="e.g. Calangute">
+          </div>
+        </div>
+        <div class="field">
+          <label for="notes">Anything else we should know</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="Number of passengers, luggage, vehicle preference..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Request callback</button>
+        <p class="form-note" id="form-note" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <img src="assets/logo-icon.png" alt="Riyansh Tours & Travels logo" class="footer-mark">
+      <div>
+        <p class="footer-name">RIYANSH TOURS &amp; TRAVELS</p>
+        <p class="footer-tag">Explore. Discover. Experience.</p>
+      </div>
+    </div>
+    <div class="footer-contact">
+      <a href="tel:+917768946143">+91 77689 46143</a>
+      <span>Proprietor: Mr. Shiva</span>
+    </div>
+    <p class="footer-copy">&copy; <span id="year"></span> Riyansh Tours &amp; Travels. All rights reserved.</p>
+  </div>
+</footer>
+
+<a class="fab-call" href="tel:+917768946143" aria-label="Call Riyansh Tours & Travels">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1L6.6 10.8z" fill="currentColor"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
